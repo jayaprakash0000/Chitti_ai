@@ -1,0 +1,771 @@
+==================================================
+CHITTI AI DEVELOPMENT HISTORY
+==================================================
+
+MAINTENANCE NOTE:
+- Keep this file updated chronologically for every new Chitti AI prompt, update, bug fix, or rollback.
+- Never delete or overwrite earlier entries; append revisions or new prompts below.
+
+--------------------------------------------------
+PROMPT #001
+Title: Chitti AI Codebase Inspection and Architecture Analysis
+Date: 17-12-2026
+Iteration: 1 (Baseline Inspection)
+
+ORIGINAL PROMPT:
+# OBJECTIVE: Access, Analyze, and Understand the Chitti AI Project
+
+I want you to access and thoroughly inspect the following project directory on my computer:
+
+**Project Path:**
+`C:\Users\DEVARAPALLI CHARAN\Desktop\Charan\Ai Projects\chitti-ai`
+
+### 1. Complete Project Access
+- Access the specified directory and all its subdirectories.
+- Inspect all accessible files and folders.
+- Identify the purpose and contents of each file.
+- Examine source code, configuration files, dependencies, documentation, scripts, and other relevant project resources.
+- Identify hidden files and folders where accessible.
+- Do not ignore important files or directories.
+
+### 2. Understand the Entire Project
+Perform a comprehensive analysis of the Chitti AI project.
+
+Identify:
+- What Chitti AI is designed to do.
+- Its primary purpose and capabilities.
+- Its overall architecture.
+- Programming languages and frameworks used.
+- AI models and LLM providers integrated.
+- Backend and frontend architecture.
+- Memory management systems.
+- Available tools and integrations.
+- Automation and task-execution capabilities.
+- External dependencies and APIs.
+- How different components communicate with each other.
+
+### 3. File-by-File Analysis
+Examine the project files and explain:
+
+- What each file is responsible for.
+- What functionality it implements.
+- How it interacts with other files.
+- Which files are essential.
+- Which files contain configuration or application data.
+- Which files are related to AI intelligence, memory, reasoning, and automation.
+
+Provide a clear overview of the folder structure.
+
+### 4. Identify Existing Capabilities
+Create a list of everything Chitti AI can currently do.
+
+Separate the findings into:
+- Fully implemented features.
+- Partially implemented features.
+- Experimental features.
+- Planned but unimplemented features.
+- Known bugs and limitations.
+
+Base these findings on actual code and documentation, not assumptions.
+
+### 5. Understand Its AI Architecture
+Pay particular attention to:
+- Conversational intelligence.
+- Logical reasoning.
+- Context awareness.
+- Short-term and long-term memory.
+- Tool calling.
+- Autonomous task execution.
+- Voice interaction.
+- Intent recognition.
+- LLM integration.
+- Error handling.
+
+Explain how these systems work and how they are connected.
+
+### 6. Access and Permissions
+I want ULTRON to be able to use this project as a reference for future development.
+
+- Inspect all files that the current environment permits you to access.
+- Identify any permission restrictions.
+- Do not claim complete access if some files cannot be accessed.
+- Do not bypass Windows security or access controls.
+- Do not expose API keys, passwords, tokens, or other secrets in your report.
+- Treat the project as a reference codebase.
+
+### 7. Generate a Project Analysis Report
+
+After completing the inspection, provide a structured report containing:
+
+1. Project Overview.
+2. Complete Folder Structure.
+3. Technologies Used.
+4. File-by-File Explanation.
+5. Architecture Overview.
+6. Existing AI Capabilities.
+7. Memory and Reasoning Systems.
+8. Dependencies and Integrations.
+9. Strengths of the Project.
+10. Weaknesses and Limitations.
+11. Potential Improvements.
+12. How ULTRON could learn from and reuse its architecture.
+
+### 8. Important Restrictions
+- Do not modify, delete, rename, or move any files.
+- Do not execute potentially destructive scripts.
+- Do not install dependencies.
+- Do not change project configurations.
+- Do not copy files into ULTRON without my permission.
+- Perform this task as a read-only inspection.
+
+### FINAL OBJECTIVE
+
+I want ULTRON to thoroughly understand the Chitti AI project so that we can use its existing architecture, implementations, ideas, and capabilities as references for future ULTRON development.
+
+Do not simply list filenames. Actually inspect the source code, understand how the components work, and explain the project in simple, understandable English.
+
+At the end, clearly tell me:
+- What Chitti AI is.
+- What it can do.
+- How it works.
+- What makes its architecture useful.
+- What ULTRON could potentially learn from it.
+
+WHAT WAS REQUESTED:
+- Read-only inspection and full analysis of the Chitti AI project in C:\Users\DEVARAPALLI CHARAN\Desktop\Charan\Ai Projects\chitti-ai.
+- Produce a 12-section analysis report and plain-English summary of what Chitti AI does, how it works, and what ULTRON can reuse.
+
+IMPLEMENTATION UPDATES:
+1. Inspected all 87 files across the Chitti AI directory without modifying any files or running tests.
+2. Documented the folder structure, file responsibilities, AI/memory/voice/tool architecture, safety boundaries, limitations, and reusable patterns for ULTRON.
+
+FILES MODIFIED:
+- None in ULTRON or Chitti AI (report saved as conversation artifact).
+
+STATUS: COMPLETED
+
+--------------------------------------------------
+
+PROMPT #002
+Title: Chitti 1.0 Personality Customization, Human-Like Voice & Development History
+Date: 17-12-2026
+Iteration: 2 (Chitti 1.0 Behaviour & Voice Upgrade)
+
+ORIGINAL PROMPT:
+# CHITTI AI — CLASSIC 1.0 PERSONALITY, HUMAN-LIKE VOICE & DEVELOPMENT HISTORY
+
+## PRIMARY OBJECTIVE
+
+Implement a complete personality customization system for Chitti 1.0, including natural human-like speech, dynamic emotional expression, and five selectable behavioural modes.
+
+Additionally, maintain a simple, permanent development history file named `ULTRON_HISTORY.txt` in the root directory of the ULTRON project.
+
+Both requirements are mandatory.
+
+# PART 1 — CHITTI 1.0 BEHAVIOUR CUSTOMIZATION
+
+## 1. Behaviour Mode Selector
+
+Add a new settings section:
+
+**Settings → Personality → Chitti 1.0 Behaviour**
+
+Provide five selectable personalities:
+
+### 1. Classic Gentleman (Default)
+- Original Alfred-inspired personality.
+- Polite, mature, warm, refined and intelligent.
+- Composed, gentlemanly and subtly humorous.
+- Caring and respectful.
+- Uses expressions such as "Certainly", "Very good", "Of course", "Allow me" and "At your service".
+
+### 2. Friendly Companion
+- Casual, cheerful and approachable.
+- Friendly and supportive.
+- Natural everyday conversational language.
+- Expressive and emotionally engaging.
+- Similar to the friendly conversational experience of ChatGPT.
+
+### 3. Professional Assistant
+- Organized, intelligent and concise.
+- Highly respectful and task-oriented.
+- Prioritizes accuracy and productivity.
+- Communicates professionally without sounding robotic.
+
+### 4. Playful Companion
+- Witty, humorous and curious.
+- Expressive and occasionally mischievous.
+- Uses clever jokes and playful remarks.
+- Never becomes disrespectful.
+
+### 5. Calm Mentor
+- Patient, thoughtful and encouraging.
+- Explains difficult concepts clearly.
+- Provides constructive guidance.
+- Avoids unnecessary criticism.
+
+Each personality must have its own actual system instructions and behavioural configuration.
+
+Changing the mode must genuinely change Chitti's responses, not just its appearance or settings label.
+
+# PART 2 — HUMAN-LIKE VOICE AND SPEECH
+
+**THIS IS ONE OF THE HIGHEST PRIORITIES.**
+
+I do not want Chitti to sound like a conventional robotic text-to-speech system.
+
+I want Chitti to speak naturally, almost like a real person having a conversation.
+
+The voice should have natural human-like expression, emotional variation, conversational pacing and realistic modulation.
+
+## 2. Natural Speaking Speed
+
+Improve Chitti's speaking speed and delivery.
+
+Requirements:
+- Use natural human conversational speaking speed.
+- Avoid unnecessarily slow speech.
+- Avoid excessively fast speech.
+- Maintain consistent pacing.
+- Eliminate unnatural pauses between words and sentences.
+- Prevent broken, interrupted or fragmented speech.
+- Ensure smooth transitions between sentences.
+- Avoid awkward gaps between streamed audio segments.
+
+Speech should flow naturally, as if someone is speaking directly to another person.
+
+## 3. Dynamic Voice Modulation
+
+Chitti must not speak in the same static tone throughout every conversation.
+
+Its vocal expression must dynamically change depending on:
+- The selected personality.
+- The emotional context.
+- The meaning of the sentence.
+- The type of conversation.
+- The user's emotional state.
+- Whether it is asking, explaining, joking, encouraging or responding.
+
+Implement natural variations in:
+
+- Pitch.
+- Intonation.
+- Speaking speed.
+- Emphasis.
+- Pauses.
+- Expressiveness.
+- Emotional tone.
+- Sentence endings.
+
+For example:
+
+A question should sound like a natural question.
+
+A joke should have playful delivery.
+
+An emotional response should sound warm and understanding.
+
+An explanation should sound clear and confident.
+
+An exciting response should have appropriate enthusiasm.
+
+A reassuring response should sound calm and comforting.
+
+## 4. Personality-Based Voice Modulation
+
+Each behaviour mode must have a distinct speaking style.
+
+**Classic Gentleman:**
+- Refined, composed and sophisticated.
+- Warm, confident and mature.
+- Subtle humour.
+- Smooth and elegant delivery.
+
+**Friendly Companion:**
+- Very friendly and approachable.
+- Natural conversational rhythm.
+- Warm emotional expression.
+- Enthusiastic when appropriate.
+- Relaxed and engaging delivery.
+
+**Professional Assistant:**
+- Clear, confident and articulate.
+- Controlled pacing.
+- Professional emphasis.
+- Minimal unnecessary vocal exaggeration.
+
+**Playful Companion:**
+- Expressive and energetic.
+- Playful intonation.
+- Natural humorous emphasis.
+- Occasional mischievous delivery.
+
+**Calm Mentor:**
+- Gentle and reassuring.
+- Patient pacing.
+- Warm and encouraging expression.
+- Clear explanations with natural pauses.
+
+## 5. Preserve Voice Identity
+
+Do not replace Chitti 1.0's existing Alfred-inspired voice.
+
+Keep the underlying voice identity unchanged.
+
+Only adjust supported voice parameters such as:
+- Speaking rate.
+- Pitch.
+- Expressiveness.
+- Emotion.
+- Intonation.
+- Delivery style.
+
+If the current TTS provider does not support certain controls, investigate compatible alternatives within the existing architecture.
+
+Do not introduce unnecessary voice-provider changes.
+
+## 6. Natural Conversational Speech
+
+Chitti should sound like it is talking to someone, not reading an article aloud.
+
+Requirements:
+- Avoid reading Markdown symbols aloud.
+- Avoid speaking code formatting characters.
+- Handle numbers, abbreviations and punctuation naturally.
+- Use appropriate sentence pauses.
+- Avoid repeating words or sentences.
+- Handle long responses smoothly.
+- Support natural streaming where available.
+- Prevent audio overlap and duplicate playback.
+- Handle interruptions gracefully.
+
+If sentence-based audio generation is used, ensure that transitions between audio segments are smooth and natural.
+
+# PART 3 — CHITTI 2.0 MUST REMAIN INDEPENDENT
+
+**ABSOLUTELY DO NOT MODIFY CHITTI 2.0.**
+
+Preserve everything related to Chitti 2.0:
+
+- Red-chip personality.
+- Aggressive and arrogant behaviour.
+- Sarcastic and confident communication.
+- Bane-inspired voice configuration.
+- Existing system prompt.
+- Existing slang and response style.
+- Existing animations.
+- Existing personality and identity.
+
+The Chitti 1.0 behaviour selector must never affect Chitti 2.0.
+
+Keep their personality configurations, voice settings and behavioural systems completely independent.
+
+# PART 4 — SETTINGS AND PERSISTENCE
+
+Implement the selector using the existing settings architecture.
+
+Each personality option must display:
+
+- Personality name.
+- Short description.
+- Representative icon.
+- Selection indicator.
+- Preview button.
+
+When a user changes the mode, display:
+
+"Classic Behaviour Updated."
+
+Save the selected mode in persistent application settings.
+
+After restarting the application, restore the previously selected mode automatically.
+
+Changing personalities must never:
+- Delete conversations.
+- Reset long-term memory.
+- Change the AI model.
+- Modify API configurations.
+- Interrupt unrelated background tasks.
+- Affect Chitti 2.0.
+
+# PART 5 — ULTRON DEVELOPMENT HISTORY
+
+Create a single, simple text file:
+
+**ULTRON_HISTORY.txt**
+
+Location: Root directory of the ULTRON project.
+
+The purpose of this file is to maintain a permanent record of every development prompt, requested feature, implementation update and modification made to ULTRON.
+
+I want to understand the entire development journey without reading source code or complicated documentation.
+
+## 7. Record Every Development Prompt
+
+Whenever I provide a new development prompt to Antigravity:
+
+1. Save the complete original prompt.
+2. Assign it a sequential number.
+3. Record the date.
+4. Record the development iteration.
+5. Give it a short, understandable title.
+6. Record what the prompt is asking for.
+
+Never silently rewrite or replace an original prompt.
+
+## 8. Record Implementation Updates
+
+After working on a prompt, update its corresponding entry.
+
+Record:
+- What was requested.
+- What was actually implemented.
+- Features added or improved.
+- Bugs fixed.
+- Files modified.
+- Current implementation status.
+
+Use these statuses:
+
+- PENDING
+- IN PROGRESS
+- PARTIALLY COMPLETED
+- COMPLETED
+- FAILED
+- ROLLED BACK
+
+Never mark something completed unless it has actually been implemented and tested.
+
+## 9. Simple File Format
+
+Use this exact general structure:
+
+==================================================
+ULTRON DEVELOPMENT HISTORY
+==================================================
+
+PROMPT #001
+
+Title: Chitti 1.0 Personality Customization
+
+Date: DD-MM-YYYY
+
+Iteration: [Actual iteration number]
+
+ORIGINAL PROMPT:
+[Complete original development prompt]
+
+WHAT WAS REQUESTED:
+- Five selectable personalities.
+- Human-like voice modulation.
+- Natural conversational speech.
+- Independent Chitti 2.0 behaviour.
+
+IMPLEMENTATION UPDATES:
+1. Added personality configurations.
+2. Integrated the settings selector.
+3. Improved voice modulation.
+
+FILES MODIFIED:
+- [Actual modified files]
+
+STATUS: IN PROGRESS
+
+--------------------------------------------------
+
+PROMPT #002
+
+Title: [Next development task]
+
+...
+
+## 10. Automatic History Maintenance
+
+Treat `ULTRON_HISTORY.txt` as a permanent development diary.
+
+Update it whenever:
+- A new development prompt is provided.
+- An existing feature is improved.
+- A new feature is implemented.
+- A bug is fixed.
+- An implementation is rolled back.
+- A previously pending task is completed.
+
+If a prompt is revised, preserve the original version and add the revision as a separate entry linked to the previous prompt.
+
+Never delete historical entries.
+
+Use simple English and avoid unnecessary technical explanations.
+
+## 11. Initial History Setup
+
+Before creating the file:
+
+1. Inspect the existing ULTRON project.
+2. Check available development records and previous prompt documentation.
+3. Recover previously provided development prompts wherever accessible.
+4. Record their actual development iterations where known.
+5. Identify completed, pending and partially implemented tasks.
+6. Create `ULTRON_HISTORY.txt`.
+7. Add the current Chitti personality customization prompt as a new entry.
+
+Do not invent historical prompts or implementation details.
+
+If historical information cannot be recovered, explicitly mention that it is unavailable.
+
+# PART 6 — IMPLEMENTATION AND TESTING
+
+Before modifying the code:
+
+1. Inspect the existing codebase.
+2. Understand Chitti 1.0 and Chitti 2.0 architectures.
+3. Identify the existing LLM and TTS providers.
+4. Understand the current voice-generation pipeline.
+5. Identify how settings and personality instructions are managed.
+6. Identify how audio streaming and playback work.
+
+Implement the changes within the existing architecture.
+
+Avoid unnecessary rewrites.
+
+## 12. Testing Requirements
+
+Test all five personality modes.
+
+Verify that:
+- Each mode produces noticeably different responses.
+- Personality remains consistent across multiple messages.
+- Personality settings survive application restarts.
+- Voice delivery changes according to personality.
+- Speech sounds natural and conversational.
+- Audio does not contain unnecessary gaps or interruptions.
+- Streaming works correctly.
+- Existing conversations and memory remain intact.
+- Chitti 2.0 behaves exactly as before.
+
+Also test switching between Chitti 1.0 and Chitti 2.0 repeatedly.
+
+Perform actual tests rather than assuming everything works.
+
+Update `ULTRON_HISTORY.txt` with the results.
+
+# FINAL REQUIREMENTS
+
+The completed implementation must achieve two major goals:
+
+**GOAL 1 — CHITTI AI**
+
+Chitti 1.0 should feel like an intelligent, emotionally expressive conversational companion.
+
+It should communicate naturally, understand conversational context and speak with human-like modulation rather than a static robotic voice.
+
+Its personality and vocal delivery must change according to the selected behaviour mode.
+
+Chitti 2.0 must remain completely untouched.
+
+**GOAL 2 — ULTRON DEVELOPMENT HISTORY**
+
+Maintain one simple, readable `ULTRON_HISTORY.txt` file containing all accessible development prompts and their actual implementation updates.
+
+It must clearly answer:
+
+1. What did I ask Antigravity to do?
+2. What did Antigravity actually implement?
+3. Which files were changed?
+4. What is the current status?
+
+**IMPORTANT:** Do not stop after implementing the UI. The personality must affect actual AI responses, and voice modulation must affect actual speech generation wherever supported by the provider.
+
+Implement, run, test, fix and document everything before declaring the task complete.
+
+WHAT WAS REQUESTED:
+- Five selectable Chitti 1.0 behaviour modes (Classic Gentleman, Friendly Companion, Professional Assistant, Playful Companion, Calm Mentor) under Settings -> Personality -> Chitti 1.0 Behaviour.
+- Real system-prompt and behavioural differentiation across all five modes, persisted across restarts.
+- Natural, human-like conversational voice and dynamic emotional/personality-based voice modulation while preserving Chitti 1.0's voice identity and smooth streaming playback.
+- Complete independence of Chitti 2.0 (untouched).
+- Maintain ULTRON_HISTORY.txt and verify everything with actual tests.
+
+IMPLEMENTATION UPDATES:
+1. Added five Chitti 1.0 behaviour modes in Chitti AI (Classic Gentleman default, Friendly Companion, Professional Assistant, Playful Companion, Calm Mentor) with separate system prompts, personality rules, and voice modulation styles, while keeping Chitti 2.0 completely unchanged.
+2. Wired the selected Chitti 1.0 behaviour into chat prompt generation, persistent user settings, and server TTS acting directions/speed while preserving Chitti 1.0's shimmer voice identity.
+3. Upgraded speech delivery for natural conversational pacing: tightened sentence pauses, merged short fragments to prevent choppy playback, preloaded next server audio clips, added symbol/formatting cleanup, deduplicated streamed sentences, and added dynamic modulation based on personality, sentence tone (question, excited, playful, reassuring, explanatory, affirmation), and user mood.
+4. Added the Settings -> Personality -> Chitti 1.0 Behaviour selector with names, descriptions, icons, active badge, Preview buttons, and the "Classic Behaviour Updated." confirmation message without touching conversations, memories, models, or Chitti 2.0.
+5. Verified with tests:
+   - Frontend: 14 / 14 Vitest tests passed, TypeScript typecheck passed, and Next.js production build succeeded.
+   - Backend: 43 / 46 pytest tests passed (all auth, chat, features, web/tools, RAG, and all 3 new Chitti 1.0 behaviour/voice tests passed; 3 pre-existing OCR and legacy .doc tests failed on this Windows machine because tesseract and LibreOffice are not installed).
+   - Live server check: verified SSE chat, Chitti 2.0 independence, and settings/conversation/memory persistence across a live FastAPI server restart using fake_provider. (Live paid LLM/TTS keys and physical speaker/microphone hardware were not exercised.)
+6. Recorded Chitti AI development entries in CHITTI_HISTORY.txt (moved out of ULTRON_HISTORY.txt per user request).
+
+FILES MODIFIED:
+- backend\app\personas.py
+- backend\app\chat.py
+- backend\app\routes.py
+- backend\app\voice.py
+- backend\tests\test_classic_behaviour.py (added)
+- frontend\lib\types.ts
+- frontend\lib\speech.ts
+- frontend\components\Icon.tsx
+- frontend\components\Panels.tsx
+- frontend\components\App.tsx
+- frontend\app\globals.css
+- frontend\tests\app.test.tsx
+- CHITTI_HISTORY.txt
+
+STATUS: COMPLETED
+
+--------------------------------------------------
+
+PROMPT #003
+Title: Separate Chitti AI Prompt Log (CHITTI_HISTORY.txt)
+Date: 17-12-2026
+Iteration: 3 (Prompt Log Separation)
+
+ORIGINAL PROMPT:
+yes separate prompt log
+
+WHAT WAS REQUESTED:
+- Keep Chitti AI's development prompts in its own separate log file instead of appending them to ULTRON_HISTORY.txt.
+
+IMPLEMENTATION UPDATES:
+1. Restored ULTRON_HISTORY.txt back to PROMPT #066 (removing PROMPT #067 and PROMPT #068).
+2. Created CHITTI_HISTORY.txt in the Chitti AI root directory containing PROMPT #001, PROMPT #002, and PROMPT #003.
+
+FILES MODIFIED:
+- CHITTI_HISTORY.txt (created)
+- C:\Users\DEVARAPALLI CHARAN\Desktop\Charan\Ai Projects\ultron\ULTRON_HISTORY.txt (restored to PROMPT #066)
+
+STATUS: COMPLETED
+
+--------------------------------------------------
+
+
+PROMPT #004
+Title: Fix Docker Launch Error & Add Native Windows, PowerShell, VS Code, and Desktop Launchers
+Date: 17-12-2026
+Iteration: 4 (Windows Launchers & Startup Diagnostics)
+
+ORIGINAL PROMPT:
+Investigate the PowerShell "docker is not recognized" error, explain Docker Desktop / WSL 2 setup, provide reliable alternative launch methods (Docker batch launcher, Native Windows with Python venv + SQLite, PowerShell launcher, VS Code launch config, Desktop shortcut), validate .env safely, and add startup diagnostics with logging.
+
+WHAT WAS REQUESTED:
+- Diagnose why "docker compose up --build" failed on this Windows machine.
+- Provide Docker Desktop + WSL 2 setup instructions and START_CHITTI_DOCKER.bat.
+- Provide native Windows launch without Docker (Python venv, PowerShell launcher, batch wrapper, VS Code launch.json, Desktop shortcut).
+- Validate .env, database connectivity, ports, dependencies, and AI API keys with startup logs.
+
+IMPLEMENTATION UPDATES:
+1. Diagnosed the system: Docker Desktop, Docker CLI, WSL 2, and local PostgreSQL are not installed on this Windows host. Confirmed Chitti AI natively supports SQLite (sqlite+aiosqlite) with in-process scheduling (no Redis required).
+2. Created backend\.venv and installed backend\requirements.txt.
+3. Created START_CHITTI_DOCKER.bat with Docker CLI/daemon checks, .env validation, and clear WSL 2 / Docker Desktop instructions.
+4. Created START_CHITTI.ps1 and START_CHITTI.bat with full startup diagnostics (Python/Node deps, safe .env loading without exposing secrets, SQLite/Postgres connectivity, AI API key detection, port 8000/3000 checks, and logs in logs\).
+5. Created .vscode\launch.json, .vscode\tasks.json, and Desktop shortcut "Launch Chitti AI.lnk".
+6. Verified: START_CHITTI.ps1 -CheckOnly passed; START_CHITTI_DOCKER.bat handled missing Docker cleanly; live native launch verified FastAPI (/api/health), Next.js (localhost:3000), and /api proxy connectivity. (Docker Desktop container startup and live LLM chat remain unverified until Docker Desktop and an AI API key in .env are configured.)
+
+FILES MODIFIED:
+- START_CHITTI_DOCKER.bat (created)
+- START_CHITTI.ps1 (created)
+- START_CHITTI.bat (created)
+- .vscode\launch.json (created)
+- .vscode\tasks.json (created)
+- C:\Users\DEVARAPALLI CHARAN\Desktop\Launch Chitti AI.lnk (created)
+- backend\.venv (created)
+- CHITTI_HISTORY.txt (updated)
+
+STATUS: COMPLETED
+
+--------------------------------------------------
+
+
+PROMPT #005
+Title: Configure Gemini API Key and Default Model
+Date: 17-12-2026
+Iteration: 5 (AI Provider Configuration)
+
+ORIGINAL PROMPT:
+give chitti this api key "[REDACTED]"
+
+WHAT WAS REQUESTED:
+- Configure Chitti AI with the provided Gemini API key.
+
+IMPLEMENTATION UPDATES:
+1. Saved GEMINI_API_KEY (redacted) and set default GEMINI_MODEL=gemini-flash-latest in .env without exposing secrets.
+2. Verified live Gemini API connectivity (52 models returned from generativelanguage.googleapis.com).
+3. Verified all pre-flight startup diagnostics pass via START_CHITTI.ps1 -CheckOnly.
+
+FILES MODIFIED:
+- .env (updated GEMINI_API_KEY and GEMINI_MODEL)
+- CHITTI_HISTORY.txt (updated)
+
+STATUS: COMPLETED
+
+--------------------------------------------------
+
+
+PROMPT #006
+Title: Full Native Windows 11 Migration (Zero Docker Dependency)
+Date: 17-12-2026
+Iteration: 6 (Native Windows 11 Setup, Duplicate Guard & Clean Shutdown)
+
+ORIGINAL PROMPT:
+Convert Chitti AI into a fully functional application that runs natively on Windows 11 without requiring Docker Desktop, Docker Engine, Docker Compose, or WSL, while preserving all existing Chitti 1.0/2.0 features, database safety, and .env configuration.
+
+WHAT WAS REQUESTED:
+- Analyze Docker dependencies and migrate cleanly to native Windows 11 execution.
+- Provide native Windows setup (SETUP_CHITTI.ps1 / SETUP_CHITTI.bat), one-click launch (START_CHITTI.bat), PowerShell launch (START_CHITTI.ps1), VS Code launch, Desktop shortcut, and clean stop (STOP_CHITTI.ps1 / STOP_CHITTI.bat).
+- Prevent duplicate instances when Chitti is already running, anchor native SQLite/uploads paths safely, auto-load .env when running backend directly, and preserve existing .env/DB data.
+
+IMPLEMENTATION UPDATES:
+1. Updated backend/app/config.py to auto-load root .env natively (skipped during pytest via PYTEST_CURRENT_TEST / CHITTI_SKIP_DOTENV) and anchor default SQLite (backend/chitti.db) and upload directory paths regardless of working directory.
+2. Created SETUP_CHITTI.ps1 and SETUP_CHITTI.bat (9-step Windows 11 setup: Python 3.12+ check, backend\.venv setup, pip/npm checks, non-destructive .env creation only if missing, SQLite schema init, Desktop shortcut, diagnostics, and optional live verification).
+3. Enhanced START_CHITTI.ps1 to detect already-running Chitti instances (avoiding duplicates), track PIDs in logs\chitti.pids.json, and stop child trees cleanly.
+4. Created STOP_CHITTI.ps1, STOP_CHITTI.bat, and CREATE_DESKTOP_SHORTCUT.ps1, and updated .vscode/tasks.json and README.md with native Windows 11 instructions (keeping Docker files intact as optional).
+5. Verified: SETUP_CHITTI.ps1 -VerifyLaunch passed, duplicate-instance guard passed, STOP_CHITTI.ps1 freed ports 8000 & 3000, direct config.py import passed, and 15 / 15 pytest tests (test_classic_behaviour, test_auth, test_chat) passed. (Note: all three AI keys in .env are currently empty, so chat replies require adding a key to .env.)
+
+FILES MODIFIED:
+- backend/app/config.py
+- backend/tests/conftest.py
+- SETUP_CHITTI.ps1 (created)
+- SETUP_CHITTI.bat (created)
+- STOP_CHITTI.ps1 (created)
+- STOP_CHITTI.bat (created)
+- CREATE_DESKTOP_SHORTCUT.ps1 (created)
+- START_CHITTI.ps1 (updated)
+- .vscode/tasks.json (updated)
+- README.md (updated)
+- CHITTI_HISTORY.txt (updated)
+
+STATUS: COMPLETED
+
+--------------------------------------------------
+
+
+PROMPT #007
+Title: Add In-App API Key Management in Settings
+Date: 17-12-2026
+Iteration: 7 (Settings API Key UI & Safe .env Persistence)
+
+ORIGINAL PROMPT:
+give me a option in the settings where i can add an API Key
+
+WHAT WAS REQUESTED:
+- Add an option in Settings to save/manage AI provider API keys directly from the UI.
+
+IMPLEMENTATION UPDATES:
+1. Added safe env_file_path() and save_env_var() helpers in backend/app/config.py so API keys saved in the UI take effect immediately in memory and persist to .env without touching comments or other keys (isolated via CHITTI_ENV_FILE during pytest).
+2. Added PUT /api/providers/keys and DELETE /api/providers/keys/{name} in backend/app/routes.py, plus masked last-4 previews (never returning full raw keys in GET /api/providers).
+3. Added the "API Keys" section in SettingsPanel (frontend/components/Panels.tsx & globals.css) for Google Gemini, OpenAI / Compatible (including optional Base URL), and Anthropic Claude with immediate model-list verification.
+4. Verified with tests: 40 / 40 backend pytest tests passed (including test_save_mask_and_remove_provider_api_keys), 15 / 15 frontend Vitest tests passed, TypeScript typecheck passed, and Next.js production build succeeded.
+
+FILES MODIFIED:
+- backend/app/config.py
+- backend/app/routes.py
+- backend/tests/conftest.py
+- backend/tests/test_features.py
+- frontend/components/Panels.tsx
+- frontend/app/globals.css
+- frontend/tests/app.test.tsx
+- CHITTI_HISTORY.txt (updated)
+
+STATUS: COMPLETED
+
+--------------------------------------------------

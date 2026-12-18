@@ -1,0 +1,36 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Chitti: Backend (FastAPI)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["app.main:app", "--reload", "--host", "127.0.0.1", "--port", "8000"],
+      "cwd": "${workspaceFolder}\\backend",
+      "python": "${workspaceFolder}\\backend\\.venv\\Scripts\\python.exe",
+      "envFile": "${workspaceFolder}\\.env",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Chitti: Frontend (Next.js)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm run dev",
+      "cwd": "${workspaceFolder}\\frontend",
+      "env": {
+        "BACKEND_URL": "http://127.0.0.1:8000"
+      }
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Chitti: Full Stack (Backend + Frontend)",
+      "configurations": [
+        "Chitti: Backend (FastAPI)",
+        "Chitti: Frontend (Next.js)"
+      ],
+      "stopAll": true
+    }
+  ]
+}

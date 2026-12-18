@@ -1,0 +1,18 @@
+﻿=== Chitti AI Native Windows 11 Setup (2026-12-17 10:19:00) ===
+10:19:00 [OK] Python 3.15.2 detected.
+10:19:00 [OK] Virtual environment ready: C:\Users\DEVARAPALLI CHARAN\Desktop\Charan\Ai Projects\chitti-ai\backend\.venv\Scripts\python.exe
+10:19:00 [INFO] Checking/installing Python dependencies from backend\requirements.txt ...
+10:19:01 [OK] Backend Python packages installed.
+10:19:01 [OK] Node.js v24.19.0 detected.
+10:19:01 [OK] Frontend dependencies ready.
+10:19:01 [OK] Frontend production build ready.
+10:19:01 [WARN] Optional: 'tesseract' not installed (only needed for OCR on scanned PDFs/images).
+10:19:01 [WARN] Optional: LibreOffice ('soffice') not installed (only needed for legacy .doc files).
+10:19:01 [OK] Existing .env preserved (not overwritten).
+10:19:01 [INFO] Initializing database schema (non-destructive) and validating configuration ...
+10:19:02 [OK] DIALECT=sqlite
+10:19:02 [OK] AI_PROVIDERS=NONE
+10:19:02 [OK] Desktop shortcut 'Launch Chitti AI.lnk' verified.
+10:19:09 [INFO] Verifying live native startup...
+10:19:18 [OK] Live backend + frontend + proxy verified successfully.
+10:19:19 [OK] Native Windows 11 setup complete! Launch Chitti anytime via START_CHITTI.bat or the Desktop shortcut.

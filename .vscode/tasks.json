@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Chitti: Setup Native Windows 11",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}\\SETUP_CHITTI.ps1\"",
+      "problemMatcher": []
+    },
+    {
+      "label": "Chitti: Startup Diagnostics",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}\\START_CHITTI.ps1\" -CheckOnly",
+      "problemMatcher": []
+    },
+    {
+      "label": "Chitti: Launch Native (PowerShell)",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}\\START_CHITTI.ps1\"",
+      "problemMatcher": []
+    },
+    {
+      "label": "Chitti: Stop Running Instance",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File \"${workspaceFolder}\\STOP_CHITTI.ps1\"",
+      "problemMatcher": []
+    }
+  ]
+}

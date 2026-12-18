@@ -1,0 +1,10 @@
+
+> chitti-web@1.0.0 start
+> next start -p 3000
+
+▲ Next.js 16.5.1
+- Local:         http://localhost:3000
+- Network:       http://192.168.137.1:3000
+✓ Ready in 249ms
+✓ Running next.config.mjs took 26ms
+Terminate batch job (Y/N)? 

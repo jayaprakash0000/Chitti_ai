@@ -1,0 +1,19 @@
+﻿=== Chitti AI Native Startup (2026-12-17 10:28:15) ===
+2026-12-17 10:28:15 [OK] Python venv found: C:\Users\DEVARAPALLI CHARAN\Desktop\Charan\Ai Projects\chitti-ai\backend\.venv\Scripts\python.exe
+2026-12-17 10:28:16 [OK] Backend Python dependencies verified.
+2026-12-17 10:28:16 [OK] Node.js v24.19.0 detected.
+2026-12-17 10:28:16 [OK] Frontend node_modules present.
+2026-12-17 10:28:16 [OK] Loading environment variables from .env (values hidden).
+2026-12-17 10:28:16 [WARN] No AI API key found (OPENAI_API_KEY, GEMINI_API_KEY, or ANTHROPIC_API_KEY). UI will open, but chat requires at least one key in .env.
+2026-12-17 10:28:16 [OK] DATABASE_URL unset -> using native SQLite (backend\chitti.db).
+2026-12-17 10:28:17 [OK] SQLite database connectivity verified.
+2026-12-17 10:28:17 [WARN] Optional tool 'tesseract' not found (OCR for scanned PDFs/images disabled).
+2026-12-17 10:28:17 [WARN] Optional tool 'soffice' (LibreOffice) not found (legacy .doc conversion disabled).
+2026-12-17 10:28:21 [OK] Port 8000 is free.
+2026-12-17 10:28:22 [OK] Port 3000 is free.
+2026-12-17 10:28:22 [INFO] Starting FastAPI backend on http://127.0.0.1:8000 ...
+2026-12-17 10:28:22 [INFO] Starting Next.js frontend (production) on http://localhost:3000 ...
+2026-12-17 10:28:23 [OK] Backend is healthy at http://127.0.0.1:8000
+2026-12-17 10:28:23 [OK] Frontend is ready at http://localhost:3000
+2026-12-17 10:32:11 [INFO] Stopping Chitti AI processes...
+2026-12-17 10:32:12 [OK] Chitti AI stopped.

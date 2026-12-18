@@ -1,0 +1,37 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: chitti
+      POSTGRES_DB: chitti
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U chitti"]
+      interval: 5s
+      retries: 20
+  backend:
+    build: ./backend
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://chitti:${POSTGRES_PASSWORD}@db:5432/chitti
+      UPLOAD_DIR: /data/uploads
+    volumes: [uploads:/data/uploads]
+    depends_on:
+      db: {condition: service_healthy}
+  frontend:
+    build:
+      context: ./frontend
+      args: {BACKEND_URL: "http://backend:8000"}
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on: [backend]
+  # Optional: gives the app a temporary public https address so your phone can reach it.
+  # docker compose --profile phone up --build     (see docs/PHONE.md)
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    profiles: ["phone"]
+    command: tunnel --no-autoupdate --url http://frontend:3000
+    depends_on: [frontend]
+volumes:
+  dbdata:
+  uploads:
